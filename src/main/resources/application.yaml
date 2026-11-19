@@ -9,3 +9,10 @@ spring:
 
   jpa:
     open-in-view: false
+
+neat:
+  api:
+    endpoint: https://apis.data.go.kr/B552845/eaTPubServiceN3/eaTSucbdListN3
+    service-key: ${NEAT_API_SERVICE_KEY}
+    use-organ-nm: 조달청
+    num-of-rows: 100
